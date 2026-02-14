@@ -1,0 +1,60 @@
+/* style.css or ui2.css */
+
+.main-container2 {
+  min-height: 50vh;         
+  display: flex;
+  flex-direction: column;     
+  justify-content: center;    
+  align-items: center;        
+  text-align: center;          
+  padding: 20px;
+ 
+}
+
+.main-head2 h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.main-head2 p {
+  font-size:17px;
+  color: #555;
+  max-width: 600px;         
+  margin: 0 auto 30px;
+}
+
+.btnandp2 {
+  display: flex;
+  flex-direction: column;      
+  align-items: center;
+  gap: 10px;                 
+}
+
+.btnandp2 p {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+
+
+
+@media screen and (max-width: 768px) {
+  .main-head2 h1 {
+    font-size: 2.2rem;
+  }
+  .main-head2 p {
+    font-size: 1rem;
+  }
+
+}
+
+@media screen and (max-width: 480px) {
+  .main-head2 h1 {
+    font-size: 1.8rem;
+  }
+  .main-head2 p {
+    font-size: 0.9rem;
+  }
+
+}

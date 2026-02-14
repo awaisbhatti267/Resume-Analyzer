@@ -1,0 +1,78 @@
+.analyze-container {
+  width: 80%;
+  max-width: 900px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* Loading circle */
+.loading-box {
+  margin-top: 40px;
+}
+
+.loading-circle {
+  width: 70px;
+  height: 70px;
+  border: 7px solid #ddd;
+  border-top-color: #2196f3;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+.resume-text {
+  background: #f4f4f4;
+  padding: 12px;
+  border-radius: 6px;
+  white-space: pre-wrap; /* preserve line breaks */
+  word-break: break-word;
+  max-height: 400px;
+  overflow-y: auto;
+  font-family: "Courier New", monospace;
+}
+
+/* Results */
+.result-box {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.result-section {
+  background: #fafafa;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+  border: 1px solid #eee;
+}
+
+.resume-text {
+  white-space: pre-wrap;
+  font-size: 14px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 5px;
+}

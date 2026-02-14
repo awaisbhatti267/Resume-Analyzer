@@ -1,0 +1,14 @@
+
+
+.app-footer {
+  width: 100%;
+  padding: 20px 30px;
+  background: #fafafa;
+  border-top: 1px solid #e5e5e5;
+  position: fixed;     /* stays at bottom */
+  bottom: 0;
+  left: 0;
+  text-align: left;    /* aligns text to left like screenshot */
+  font-size: 14px;
+  color: #555;
+}

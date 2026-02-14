@@ -1,0 +1,66 @@
+/* style.css or ui.css */
+
+.main-container {
+  min-height: 50vh;         
+  display: flex;
+  flex-direction: column;     
+  justify-content: center;    
+  align-items: center;        
+  text-align: center;          
+  padding: 20px;
+ 
+}
+
+.main-head h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.main-head p {
+  font-size:17px;
+  color: #555;
+  max-width: 600px;         
+  margin: 0 auto 30px;
+}
+
+.btnandp {
+  display: flex;
+  flex-direction: column;      
+  align-items: center;
+  gap: 10px;                 
+}
+
+.btnandp p {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+
+
+
+@media screen and (max-width: 768px) {
+  .main-head h1 {
+    font-size: 2.2rem;
+  }
+  .main-head p {
+    font-size: 1rem;
+  }
+  .uploadbtnn {
+    padding: 15px 40px;
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .main-head h1 {
+    font-size: 1.8rem;
+  }
+  .main-head p {
+    font-size: 0.9rem;
+  }
+  .uploadbtnn {
+    padding: 12px 30px;
+    font-size: 18px;
+  }
+}

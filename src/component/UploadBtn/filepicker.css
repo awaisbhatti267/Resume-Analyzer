@@ -1,0 +1,155 @@
+.uploadbtnn {
+  background: #4a90e2;
+  color: white;
+  padding: 20px 60px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 24px;
+  font-weight: 600;
+
+}
+
+.uploadbtnn:hover {
+  background-color: #3d78bd;
+
+}
+
+.uploadbtnn .icon {
+  font-size: 20px;
+  margin-right: 8px;
+}
+.uploadbtnn2{
+  background: #e53935;
+  color: white;
+  padding: 20px 60px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.uploadbtnn2:hover {
+  background-color: #c62828;
+
+}
+
+.uploadbtnn2 .icon {
+  font-size: 20px;
+  margin-right: 8px;
+}
+
+/* ====== Shared Animation ====== */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Your styles stay untouched above */
+
+/* ===========================
+   FILE TABLE (ADDED)
+=========================== */
+.file-table {
+  width: 600px;
+  margin: 30px auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+/* Row layout */
+.file-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Index */
+.file-index {
+  width: 40px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* File Name */
+.file-name {
+  flex: 1;
+  padding-left: 10px;
+}
+
+/* Status Icon Box */
+.file-status {
+  width: 50px;
+  text-align: center;
+}
+
+/* Reuse your spinner animation */
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+/* ===========================
+   ANALYZE BUTTON (ADDED)
+=========================== */
+.analyze-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.analyze-btn:hover {
+  opacity: 0.8;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+
+/* ===========================
+   RESPONSIVE TABLE (ADDED)
+=========================== */
+@media screen and (max-width: 480px) {
+  .file-table {
+    width: 90%;
+  }
+
+  .file-row {
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+  }
+
+  .file-status,
+  .file-index {
+    width: auto;
+  }
+}
+
+
+/* Mobile Responsive */
+@media screen and (max-width: 768px) {
+  .uploadbtnn {
+    padding: 20px 50px; /* smaller padding */
+    font-size: 22px;     /* smaller font */
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .uploadbtnn {
+    padding: 15px 30px; /* very small screens */
+    font-size: 18px;    /* smaller font */
+  }
+}

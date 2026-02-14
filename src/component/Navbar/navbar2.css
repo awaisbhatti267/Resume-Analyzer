@@ -1,0 +1,110 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar Container */
+.navbar2 {
+  width: 100%;
+  height: 70px;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo container */
+.logo2 a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  gap: 8px;
+}
+.link-btn {
+  background: none;
+  border: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* AI Block (similar to iLovePDF logo style) */
+.ai-block {
+  background: #4a90e2;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* “Powered Resume Analyzer” text */
+.brand-text {
+  color: #000;
+   font-size: 22px;
+  font-weight: 600;
+}
+
+/* Navigation Links */
+.nav-links2 {
+  display: flex;
+  list-style: none;
+  gap: 8px;
+  align-items: center;
+}
+
+.nav-links2 li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 18px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.nav-links2 li a:hover {
+  color: #4a90e2;
+}
+
+/* Sign Up button (red like iLovePDF) */
+.signup-btn {
+  background: #e53935;
+  color: white !important;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: #c62828;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar2 {
+    padding: 0 20px;
+  }
+
+  .brand-text {
+    font-size: 16px;
+  }
+
+  .ai-block {
+    font-size: 16px;
+    padding: 4px 8px;
+  }
+
+  .nav-links2 {
+    gap: 15px;
+  }
+}
